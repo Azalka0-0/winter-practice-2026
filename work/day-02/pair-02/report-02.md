@@ -9,6 +9,33 @@
 Пустая форма не отправляется, браузер просит заполнить поля. При повторной отправке одинаковой заявки система находит дубликат и блокирует его.
 После импорта появилось 8 записей: от REQ-001 до REQ-008. Ошибочные даты обнаружились в REQ-003 и REQ-008, вместо них отображается #VALUE!.
 
-## Что подтверждают ваши файлы и что осталось проверить?
+## Скрины
+![1 screen](screens/screen_01.png)
 
-CSV-файл подтверждает очистку данных, а скриншоты — работу сайта, передачу заявок и проверку дублей. Осталось проверить контрольную формулу OK/STOP и убедиться, что все скриншоты добавлены в отчёт.
+![2 screen](screens/screen_02.png)
+
+![3 screen](screens/screen_03.png)
+
+![4 screen](screens/screen_04.png)
+
+![5 screen](screens/screen_05.png)
+
+![6 screen](screens/screen_06.png)
+
+![7 screen](screens/screen_07.png)
+
+![8 screen](screens/screen_08.png)
+
+![9 screen](screens/screen_09.png)
+
+![10 screen](screens/screen_10.png)
+
+![11 screen](screens/screen_11.png)
+
+![12 screen](screens/screen_12.png)
+
+![13 screen](screens/screen_13.png)
+
+![14 screen](screens/screen_14.png)
+
+![15 screen](screens/screen_15.png)
