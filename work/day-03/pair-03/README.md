@@ -32,5 +32,5 @@
 - `RISOVAT_SPRITY.md` — инструкция, как рисовать спрайты
 
 ## Результаты проверки
-work/day-03/pair-03/01-defeat.png
-work/day-03/pair-03/02-victory.png
+![screen](01-defeat.png)
+![screen](02-victory.png)
