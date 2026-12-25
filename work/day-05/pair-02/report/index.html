@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Отчёт о фокусе</title>
+  <style>
+    body { max-width: 640px; margin: 24px auto; padding: 0 16px; font: 15px system-ui, sans-serif; }
+    .row { display: grid; grid-template-columns: 100px 1fr 70px; gap: 8px; align-items: center; margin: 6px 0; }
+    .bar { height: 18px; background: #126856; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Фокус по дням</h1>
+  <button id="demo">Учебные данные</button>
+  <label>Открыть CSV <input id="file" type="file" accept=".csv"></label>
+  <p id="summary"></p>
+  <div id="chart"></div>
+  <script src="report.js"></script>
+</body>
+</html>

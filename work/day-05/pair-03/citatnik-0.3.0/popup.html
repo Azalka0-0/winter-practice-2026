@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Цитатник</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Цитатник</h1>
+  <button id="take">Взять выделение</button>
+  <label for="quote">Цитата</label>
+  <textarea id="quote" rows="4" maxlength="400"></textarea>
+  <label for="source">Источник</label>
+  <input id="source" maxlength="100" placeholder="Название статьи">
+  <button id="save">Сохранить</button>
+  <p id="status" role="status"></p>
+  <p>Записей: <span id="count">0</span></p>
+  <div id="list"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

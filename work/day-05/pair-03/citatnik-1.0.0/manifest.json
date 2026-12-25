@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Цитатник",
+  "version": "1.0.0",
+  "description": "Сохраняет выделенные цитаты и их источники",
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ]
+}
