@@ -27,4 +27,4 @@
 - `guard.png` — двухкадровый спрайт охранника (32×16 px);
 
 ## Результат проверки
-work/day-03/pair-01/01-guard-grid.png
+![screen](01-guard-grid.png)
